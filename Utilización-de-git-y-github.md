@@ -31,9 +31,9 @@ Para ver el estado: <br/>
 Para cambiar de rama:
 `git checkout <nombre-rama>`
 
-|title| asd| asd
-|asd|asd|asd
-
+Comando              |  Ejemplo  |  Explicación
+:-------------------------:|:-------------------------:|:-------------------------:
+`git status` | `git status` | Solamente te muestra el estado de tus commits
 
 Referencias para mirar: <br/>
 https://www.instagram.com/p/CgrgfJejb6Q/?utm_source=ig_web_copy_link <br/>
