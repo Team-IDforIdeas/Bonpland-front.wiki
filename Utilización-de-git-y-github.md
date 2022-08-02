@@ -2,13 +2,6 @@ Con respecto a la creación de ramas, crearemos una rama development a partir de
 
 Algunos comandos que utilizaremos continuamente:
 
-
-
-
-
-Para cambiar de rama:
-`git checkout <nombre-rama>`
-
 Comando              |  Ejemplo  |  Explicación
 :-------------------------:|:-------------------------:|:-------------------------:
 `git status` | `git status` | Solamente te muestra el estado de tus commits
@@ -16,7 +9,7 @@ Comando              |  Ejemplo  |  Explicación
 `git remote add <nombre> <link-repositorio-remoto>` | `git remote add origin https://github.com/Team-IDforIdeas/Bonpland-front.git` | Para añadir repositorio remoto
 `git add <nombre-de-archivo.extension>` | `git add src/index.html` | Para añadir solo un archivo al staging area 
 `git add .` | `git add .` | Añade todos los archivos al staging area
-`git commit -m "ACCION: mensaje de prueba"` | `git commit -m "ADD: accion que hace`` | Realiza un commit de los cambios, no olvides de poner un mensaje con la acción que se esta haciendo
+`git commit -m "ACCION: mensaje de prueba"` | `git commit -m "ADD: accion que hace` | Realiza un commit de los cambios, no olvides de poner un mensaje con la acción que se esta haciendo
 `git push origin <nombre-de-la-rama-remota>` | `git push origin master` | Realiza un push osea que lleva los cambios de nuestra maquina local al repositorio remoto en github
 `git branch <nombre-rama>` | `git branch bug` | Crea una rama local en la que nosotros haremos cambios en desarrollo
 `git branch -d <nombre-rama>` | `git branch -d bug` | Elimina la rama local
