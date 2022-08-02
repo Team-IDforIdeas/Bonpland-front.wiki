@@ -9,7 +9,8 @@ Para añadir todos los archivos de golpe al staging area
 
 Para hacer un commit:
 `git commit -m "ADD: accion que hace"`
-por ejemplo: `git commit -m "FIX: arreglar el navbar"`
+por ejemplo: 
+`git commit -m "FIX: arreglar el navbar"`
 
 Para hacer un push:
 `git push origin <nombre-de-la-rama-remota>`
@@ -23,7 +24,7 @@ Para crear una nueva rama:
 Para eliminar una rama:
 `git branch -d <nombre-rama>`
 
-Para ver el estado:
+Para ver el estado: <br/>
 `git status`
 
 Para cambiar de rama:
