@@ -3,3 +3,11 @@ Con respecto a la creación de ramas, crearemos una rama development a partir de
 Algunos comandos que utilizaremos continuamente:
 
 `git add <nombre-de-archivo.extension>` 
+
+Para añadir todos los archivos de golpe al staging area
+`git add .`
+
+Para hacer un commit:
+`git commit -m "ADD: accion que hace"`
+por ejemplo: `git commit -m "FIX: arreglar el navbar"`
+
