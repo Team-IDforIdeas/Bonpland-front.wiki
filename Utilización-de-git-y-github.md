@@ -2,6 +2,7 @@ Con respecto a la creación de ramas, crearemos una rama development a partir de
 
 Algunos comandos que utilizaremos continuamente:
 
+Para añadir un solo archivo
 `git add <nombre-de-archivo.extension>` por ejemplo `git add src/index.html`
 
 Para añadir todos los archivos de golpe al staging area
