@@ -32,7 +32,7 @@ Para cambiar de rama:
 `git checkout <nombre-rama>`
 
 
-<span style="color: lime">Referencias para mirar: </span><br/>
+Referencias para mirar: <br/>
 https://www.instagram.com/p/CgrgfJejb6Q/?utm_source=ig_web_copy_link <br/>
 https://www.youtube.com/watch?v=sH9g77J92ns
 
