@@ -34,7 +34,7 @@ Para cambiar de rama:
 Comando              |  Ejemplo  |  Explicación
 :-------------------------:|:-------------------------:|:-------------------------:
 `git status` | `git status` | Solamente te muestra el estado de tus commits
-`git status` | `git status` | Solamente te muestra el estado de tus commits
+`git clone <nombre-repo>` | `git clone https://github.com/Team-IDforIdeas/Bonpland-front.git` | Para clonar un repositorio localmente
 `git status` | `git status` | Solamente te muestra el estado de tus commits
 `git status` | `git status` | Solamente te muestra el estado de tus commits
 `git status` | `git status` | Solamente te muestra el estado de tus commits
